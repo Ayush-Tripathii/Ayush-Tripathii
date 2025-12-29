@@ -1,16 +1,21 @@
-## Hi there 👋
+Hi there 👋, I'm Ayush Tripathi
 
-<!--
-**Ayush-Tripathii/Ayush-Tripathii** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a software engineer who enjoys building practical solutions and learning through hands-on development. I focus on writing clean, readable, and maintainable code while continuously improving my problem-solving skills.
 
-Here are some ideas to get you started:
+🚀 About Me
+- 💻 Interested in building real-world applications and scalable systems  
+- 🌱 Always learning and exploring new technologies  
+- 🛠 Enjoy turning ideas into working solutions  
+- 🤝 Open to collaboration and meaningful opportunities  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🧰 Tech Stack
+- Languages: Python, JavaScript, Solidity, HTML5, CSS3  
+- Tools: Git, GitHub  
+- Concepts: Programming fundamentals, clean code practices, Blockchain Fundamentals
+
+ 📌 What I'm Working On
+- Improving my coding skills through projects  
+- Exploring Blockchain development concepts  
+- Building small but meaningful applications
+
+Thanks for visiting my profile!
